@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar o Wren CLI (fonte oficial wren-lang)
+        run: |
+          git clone --depth 1 --recurse-submodules \
+            https://github.com/wren-lang/wren-cli.git "$HOME/wren-ara394"
+          make -C "$HOME/wren-ara394/projects/make" -j2
+          "$HOME/wren-ara394/bin/wren_cli" --version
+      - name: Testes
+        run: |
+          chmod +x bin/ara394
+          ./bin/ara394 --version
+          sh tests/testes.sh
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara394 grafico > assets/grafico.svg
+          git diff --exit-code assets/grafico.svg
