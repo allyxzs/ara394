@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="280" viewBox="0 0 820 280">
+<rect x="0" y="0" width="820" height="280" fill="#f2e8d5"/>
+<rect x="14" y="14" width="792" height="252" fill="none" stroke="#17556b" stroke-width="2"/>
+<rect x="22" y="22" width="776" height="236" fill="none" stroke="#b39b6d" stroke-width="1"/>
+<text x="410" y="52" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#a8542f">CARTA FLUVIAL · FOLHA 394</text>
+<text x="410" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#14313d">ARA 394 — Teoria da bifurcação</text>
+<text x="410" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#5d6b5a">Onde o rio se divide</text>
+<path d="M410 138 C410 158 410 166 410 180" fill="none" stroke="#17556b" stroke-width="13" stroke-linecap="round"/>
+<path d="M410 180 C372 200 336 208 292 224 C258 236 228 244 190 258" fill="none" stroke="#17556b" stroke-width="8" stroke-linecap="round"/>
+<path d="M410 180 C448 200 484 208 528 224 C562 236 592 244 630 258" fill="none" stroke="#17556b" stroke-width="8" stroke-linecap="round"/>
+<path d="M292 224 C268 238 250 246 224 258" fill="none" stroke="#17556b" stroke-width="5" stroke-linecap="round"/>
+<path d="M292 224 C316 238 334 246 356 258" fill="none" stroke="#17556b" stroke-width="5" stroke-linecap="round"/>
+<path d="M528 224 C504 238 486 246 464 258" fill="none" stroke="#17556b" stroke-width="5" stroke-linecap="round"/>
+<path d="M528 224 C552 238 570 246 596 258" fill="none" stroke="#17556b" stroke-width="5" stroke-linecap="round"/>
+<path d="M410 180 C410 206 410 232 410 258" fill="none" stroke="#17556b" stroke-width="6" stroke-linecap="round"/>
+<text x="424" y="160" font-family="Georgia, serif" font-size="12" fill="#14313d">mu &lt; 0: um canal</text>
+<text x="424" y="198" font-family="Georgia, serif" font-size="12" fill="#14313d">mu &gt; 0: dois, quatro, ...</text>
+</svg>
