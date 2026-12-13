@@ -1,0 +1,20 @@
+#!/bin/sh
+# ARA 394 — Teoria da bifurcação em Wren.
+# Localiza o Wren CLI: $WREN_BIN, ~/wren-ara394/bin/wren_cli,
+# ./wren/bin/wren_cli ou "wren_cli"/"wren" do PATH.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if [ -n "${WREN_BIN:-}" ]; then
+    WREN=$WREN_BIN
+elif [ -n "${HOME:-}" ] && [ -x "$HOME/wren-ara394/bin/wren_cli" ]; then
+    WREN=$HOME/wren-ara394/bin/wren_cli
+elif [ -x /home/hatch/wren-ara394/bin/wren_cli ]; then
+    WREN=/home/hatch/wren-ara394/bin/wren_cli
+elif [ -x "$DIR/wren/bin/wren_cli" ]; then
+    WREN=$DIR/wren/bin/wren_cli
+elif command -v wren_cli >/dev/null 2>&1; then
+    WREN=wren_cli
+else
+    WREN=wren
+fi
+exec "$WREN" "$DIR/src/ara394.wren" "$@"
